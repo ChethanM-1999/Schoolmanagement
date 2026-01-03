@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Welcome page</title>
+<style>
+
+body>div{
+width:500px;
+height:250px;
+padding:20px;
+margin:0px 500px;
+color:blue;
+position:relative;
+}
+#a>button{
+margin:100px 50px;
+font-size:20px;
+padding:5px 15px;
+border-radius:5px;
+position:absolute;
+}
+#b>button{
+margin:100px 400px;
+font-size:20px;
+padding:5px 15px;
+border-radius:5px;
+position:absolute;
+}
+h1{
+background-color:black;
+width:500px;
+padding:10px;
+color:white;
+border-radius:10px;
+box-shadow:0px 0px 20px red;
+}
+#a>button:hover{
+  background-color:blue;
+  color:white;
+}
+#b>button:hover{
+  background-color:blue;
+  color:white;
+}
+</style>
+</head>
+<body>
+<div>
+<form action="welcome" id="a">
+<h1>Welcome to My School Management</h1>
+<button>Add</button>
+</form>
+<form action="display" id="b">
+<button>Display</button>
+</form>
+</div>
+
+</body>
+</html>
